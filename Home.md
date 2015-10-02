@@ -1,4 +1,4 @@
 Welcome to the goldenseal wiki!
 
-Deploying with openldap  
-Deploying with ActiveDirectory  
+[LDAP/ActiveDirectory Notes](LDAP-ActiveDirectory-notes)  
+
