@@ -9,5 +9,5 @@ For authentication and authorization with ActiveDirectory:
 Troubleshooting:  
 
 1. on the rails server, confirm that you can connect to your ldap/AD server using the command-line tool `ldapsearch`  
-1. on your ldapAD server, make sure your admins are members of a group called "admin"  
+1. on your ldap/AD server, make sure your admins are members of a group called "admin"  
 1. replicate the structure of your ldap users and groups in the ldap.yml file  
