@@ -2,7 +2,8 @@ For authentication and authorization with OpenLDAP:
 * use the config/initializers/devise.rb straight out of the box  
 
 For authentication and authorization with ActiveDirectory:  
-* in config/initializers/devise.rb, set config.ldap_use_admin_to_bind = true  
+* in config/initializers/devise.rb, set `config.ldap_use_admin_to_bind = true`  
+* in config/ldap.yml, change the attribute to match the output from ActiveDirectory - for example: `attribute: sAMAccountName`  
 
 [This issue](https://github.com/cschiewek/devise_ldap_authenticatable/issues/96) offered helpful tips about how things fit together for ActiveDirectory connections.  
 
