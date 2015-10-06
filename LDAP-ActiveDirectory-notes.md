@@ -3,7 +3,12 @@ For authentication and authorization with OpenLDAP:
 
 For authentication and authorization with ActiveDirectory:  
 * in config/initializers/devise.rb, set `config.ldap_use_admin_to_bind = true`  
-* in config/ldap.yml, change the attribute to match the output from ActiveDirectory - for example: `attribute: sAMAccountName`  
+* in config/ldap.yml, change the default section so the attribute, base (hierarchy within which to find the attribute), and group_base (hierarchy within which to find the 'admin' group) match the output from ActiveDirectory - for example:  
+```
+attribute: sAMAccountName  
+base: CN=UUsers,DC=ULib,DC=Univ,DC=edu
+group_base: OU=UGroups,DC=ULib,DC=Univ,DC=edu
+```  
 
 [This issue](https://github.com/cschiewek/devise_ldap_authenticatable/issues/96) offered helpful tips about how things fit together for ActiveDirectory connections.  
 
